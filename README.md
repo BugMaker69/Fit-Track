@@ -1,16 +1,25 @@
-# fit_track_app
+# 💪 FitTrack
 
-A new Flutter project.
+FitTrack is a clean and efficient fitness tracking app built with **Flutter**.  
+It helps users log workouts, track sets/reps/weights, and monitor their progress with simple and intuitive visuals.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- 🏋️ **Workout Logging** – Add exercises and record sets, reps, and weights.  
+- 📊 **Progress Tracking** – Visualize improvements over time with clear statistics.  
+- 📚 **Exercise Library** – Includes common exercises with their targeted muscle groups.  
+- ⚡ **Smooth State Management** – Powered by **Cubit** for fast and responsive UI.  
+- 💾 **Offline Storage** – All data is stored locally using **Sqflite**.  
+- 🎨 **Modern UI** – Clean Material 3 design with user-friendly navigation.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠 Tech Stack
+- **Flutter**
+- **Dart**
+- **Cubit (Bloc)**
+- **Sqflite**
+- **Material Design 3**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
